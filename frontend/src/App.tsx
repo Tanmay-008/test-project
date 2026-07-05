@@ -7,7 +7,7 @@ function App() {
   const [data, setdata] = useState()
 
   useEffect(() => {
-    axios.get("http://187.127.188.142:3000/api/hello").then((res) => {
+    axios.get("http://api.tanmayshirbhayye.tech:3000/api/hello").then((res) => {
       setdata(res.data)
     }).catch((err) => {
       console.log(err)

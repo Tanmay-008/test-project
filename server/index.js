@@ -7,7 +7,7 @@ app.use(cors({
     origin: [
         "http://localhost:5173",
         "http://localhost:5174",
-        "http://187.127.188.142:5174"
+        "http://tanmayshirbhayye.tech:5174"
     ]
 }));
 app.use(express.json());
